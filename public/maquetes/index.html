@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casas e Propriedades</title>
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!-- LOCAL CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- FONTES LOCAL -->
+  <link rel="stylesheet" href="../css/fontes/dinpro/dinpro.css">
+  <link rel="stylesheet" href="../css/fontes/montserrat/montserrat.css">
+  <link rel="stylesheet" href="../css/fontes/opensans/opensans.css">
+
+</head>
+
+<body>
+
+  <!--------------------------------------------------------------------- Header --------------------------------------------------------------------->
+
+  <!----------------------------------------- Desktop ---------------------------------------->
+
+  <header class="container-fluid">
+    <div class="row d-none d-lg-block">
+      <div class="col-12 d-flex justify-content-center pt-4 pb-3">
+        <img src="../imagens/logo.png" alt="logótipo" class="logotipo py-0">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-12 d-none d-lg-flex justify-content-center">
+        <nav class="navbar navbar-expand-lg background_nav">
+          <div class="container-fluid">
+            <div class="collapse navbar-collapse d-flex justify-content-center" id="navbarNavDropdown">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase active" href="index.html">HOME</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    EMPRESA
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">HISTORIAL</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">FILOSOFIA E VALORES</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    PROJECTOS EM COMERCIALIZAÇÃO
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item submenu" href="#">TERRAÇOS-ALMADA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item submenu" href="#">JARDIM-BRAGA</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    PORTFÓLIO
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Varandas Lorem - Almada</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Vila Ipsum - Sessimbra</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Campo Dolor - Braga</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Estrada Sit - Lisboa</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Rua Amet - Porto</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="#">CONTACTOS</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <div class="row d-none d-lg-block">
+      <div class="col-12 carousel_position px-0">
+        <div id="carousel_banner" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../imagens/banner/cabecalho1.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Experiência - Profissionalismo</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho2.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Sustentabilidade - Qualidade de vida</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho5.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Experiência - Qualidade de Construção</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho3.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Engenharia - Arquitetura</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho4.jpg" class="d-block w-100" alt="...">
+              <div class="carousel-caption d-none d-md-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Engenharia - Arquitetura</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!----------------------------------------- Mobile ---------------------------------------->
+
+    <div class="row d-lg-none m-auto">
+      <div class="col-12 mobile_nav_location text-center d-flex justify-content-center align-items-center px-0" id="nav_localizacao">
+        <img src="../imagens/logo.png" alt="logótipo" class="logotipo_mobile m-auto">
+        <nav class="navbar navbar-dark d-block bg-dark nav_mobile" id="nav_mobile">
+          <div class="container-fluid nav_icon justify-content-end">
+            <button class="navbar-toggler border border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+              <img src="../imagens/mobile/abrir-menu.svg" alt="" class="navbar-toggler-icon" id="botao_menu">
+            </button>
+          </div>
+        
+          <div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark">
+            <div class="bg-dark p-4">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase active" href="index.html">HOME</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    EMPRESA
+                  </a>
+                  <ul class="dropdown-menu dropdown_mobile_background">
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">HISTORIAL</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">FILOSOFIA E VALORES</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    PROJECTOS EM COMERCIALIZAÇÃO
+                  </a>
+                  <ul class="dropdown-menu dropdown_mobile_background">
+                    <li><a class="dropdown-item submenu" href="#">TERRAÇOS-ALMADA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item submenu" href="#">JARDIM-BRAGA</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    PORTFÓLIO
+                  </a>
+                  <ul class="dropdown-menu dropdown_mobile_background">
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Varandas Lorem - Almada</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Vila Ipsum - Sessimbra</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Campo Dolor - Braga</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Estrada Sit - Lisboa</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-uppercase submenu" href="#">Rua Amet - Porto</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="#">CONTACTOS</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+    
+    <div class="row d-block d-lg-none">
+      <div class="col-12 carousel_position px-0">
+        <div id="carousel_banner" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../imagens/banner/cabecalho1.jpg" class="d-block w-100 maxh_mobile" alt="...">
+              <div class="carousel-caption d-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Experiência - <span><br></span> Profissionalismo</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho2.jpg" class="d-block w-100 maxh_mobile" alt="...">
+              <div class="carousel-caption d-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Sustentabilidade - <span><br></span> Qualidade de vida</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho5.jpg" class="d-block w-100 maxh_mobile" alt="...">
+              <div class="carousel-caption d-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Experiência - <span><br></span> Qualidade de Construção</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho3.jpg" class="d-block w-100 maxh_mobile" alt="...">
+              <div class="carousel-caption d-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Engenharia - <span><br></span> Arquitetura</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="../imagens/banner/cabecalho4.jpg" class="d-block w-100 maxh_mobile" alt="...">
+              <div class="carousel-caption d-block text-start">
+                <h3>Casas & Propriedades</h3>
+                <hr>
+                <p class="text-light text-uppercase">Engenharia - <span><br></span> Arquitetura</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!----------------------------------------- /Mobile ---------------------------------------->
+
+  <!--------------------------------------------------------------------- Main --------------------------------------------------------------------->
+
+  <!-----------------------------------------Desktop ---------------------------------------->
+
+  <main class="container-fluid">
+    <div class="row d-none d-lg-block">
+      <div class="col-12">
+        <h1>Terraços - Almada</h1>
+        <hr>
+      </div>
+    </div>
+
+    <div class="row altura_carrosel d-none d-lg-block">
+      <div class="col-12 px-0">
+        <div id="card_destaques" class="carousel slide" data-bs-ride="carousel">
+
+          <div class="card_propriedades">
+
+            <h3>Terraços - Almada</h3>
+
+            <hr>
+            
+            <h3 class="text-uppercase my-3">T1</h3>
+
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#card_destaques" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#card_destaques" data-bs-slide-to="1"  aria-label="Slide 2"></button>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#card_destaques" data-bs-slide="prev">
+              <img src="../imagens/setas/seta-esquerda-branca.svg" class="indicadores" alt="Previous">
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#card_destaques" data-bs-slide="next">
+              <img src="../imagens/setas/seta-direita-branca.svg" class="indicadores" alt="Previous">
+            </button>
+            
+            <div class="d-flex justify-content-center">
+              <a href="#">
+                <button class="button_ver_mais text-uppercase">Ver Mais</button>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active carossel_padd">
+              <div class="grid">
+                <img src="../imagens/t0/01.jpg" class="d-block" alt="...">
+                <img src="../imagens/t0/02.jpg" class="d-block" alt="...">
+                <img src="../imagens/t0/03.jpg" class="d-block" alt="...">
+                <img src="../imagens/t0/04.jpg" class="d-block" alt="...">
+              </div>
+            </div>
+            <div class="carousel-item carossel_padd grid">
+              <div>
+                <img src="../imagens/t0/05.jpg" class="d-block" alt="...">
+              </div>
+            </div>
+          </div>
+        </div> 
+      </div> 
+    </div>   
+
+    <div class="row d-none d-lg-block">
+      <div class="col-12 shadow_divisoria">
+      </div>
+    </div>
+
+    <div class="row d-none d-lg-block">
+      <div class="col-12">
+        <h1>Jardim - Braga</h1>
+        <hr>
+      </div>
+    </div>
+
+    <div class="row m-auto altura_carrosel d-none d-lg-block">
+      <div class="col-12 px-0">
+        <div id="card_destaques_02" class="carousel slide " data-bs-ride="carousel">
+
+          <div class="card_propriedades">
+
+            <h3>Jardim - Braga</h3>
+
+            <hr>
+            
+            <h3 class="text-uppercase my-3">T0</h3>
+
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#card_destaques_02" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#card_destaques_02" data-bs-slide-to="1"  aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#card_destaques_02" data-bs-slide-to="2"  aria-label="Slide 3"></button>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#card_destaques_02" data-bs-slide="prev">
+              <img src="../imagens/setas/seta-esquerda-branca.svg" class="indicadores" alt="Previous">
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#card_destaques_02" data-bs-slide="next">
+              <img src="../imagens/setas/seta-direita-branca.svg" class="indicadores" alt="Next">
+            </button>
+            
+            <div class="d-flex justify-content-center">
+              <a href="#">
+                <button class="button_ver_mais button_ver_mais text-uppercase">Ver Mais</button>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active carossel_padd">
+              <div class="grid">
+                <img src="../imagens/t1/01.jpg" class="d-block" alt="...">
+                <img src="../imagens/t1/02.jpg" class="d-block" alt="...">
+                <img src="../imagens/t1/03.jpg" class="d-block" alt="...">
+                <img src="../imagens/t1/04.jpg" class="d-block" alt="...">
+              </div>
+            </div>
+            <div class="carousel-item carossel_padd">
+              <div class="grid">
+                <img src="../imagens/t1/05.jpg" class="d-block" alt="...">
+                <img src="../imagens/t1/06.jpg" class="d-block" alt="...">
+                <img src="../imagens/t1/01.jpg" class="d-block" alt="...">
+                <img src="../imagens/t1/02.jpg" class="d-block" alt="...">
+                
+              </div>
+            </div>
+            <div class="carousel-item carossel_padd">
+              <div>
+                <img src="../imagens/t1/03.jpg" class="d-block" alt="...">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <!----------------------------------------- Mobile ---------------------------------------->
+
+    <div class="row d-block d-lg-none">
+      <div class="col-12">
+        <h1>Terraços - Almada</h1>
+        <hr class="mobile_hr">
+      </div>
+    </div>
+
+    <div class="row d-block d-lg-none">
+      <div class="col-12 px-0">
+        <div id="card_destaques_mobile" class="carousel slide" data-bs-ride="carousel">
+
+          <div class="card_propriedades">
+
+            <h3>Terraços - Almada</h3>
+
+            <hr>
+            
+            <h3 class="text-uppercase my-3">T1</h3>
+
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#card_destaques_mobile" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#card_destaques_mobile" data-bs-slide-to="1"  aria-label="Slide 2"></button>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#card_destaques_mobile" data-bs-slide="prev">
+              <img src="../imagens/setas/seta-esquerda-branca.svg" class="indicadores" alt="Previous">
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#card_destaques_mobile" data-bs-slide="next">
+              <img src="../imagens/setas/seta-direita-branca.svg" class="indicadores" alt="Previous">
+            </button>
+            
+            <div class="d-flex justify-content-center">
+              <a href="#">
+                <button class="button_ver_mais text-uppercase">Ver Mais</button>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active carossel_padd">
+              <div>
+                <img src="../imagens/t0/01.jpg" class="d-block w-100 h-100 px-4" alt="...">
+              </div>
+            </div>
+            <div class="carousel-item carossel_padd">
+              <div>
+                <img src="../imagens/t0/02.jpg" class="d-block w-100 h-100 px-4" alt="...">
+              </div>
+            </div>
+          </div>
+        </div> 
+      </div> 
+    </div>
+
+    <div class="row d-block d-lg-none">
+      <div class="col-12 shadow_divisoria">
+      </div>
+    </div>
+
+    <div class="row d-block d-lg-none">
+      <div class="col-12">
+        <h1>Jardim - Braga</h1>
+        <hr class="mobile_hr">
+      </div>
+    </div>
+
+    <div class="row d-block d-lg-none">
+      <div class="col-12 px-0">
+        <div id="card_destaques_mobile_02" class="carousel slide" data-bs-ride="carousel">
+
+          <div class="card_propriedades">
+
+            <h3>Jardim - Braga</h3>
+
+            <hr>
+            
+            <h3 class="text-uppercase my-3">T0</h3>
+
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#card_destaques_mobile_02" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#card_destaques_mobile_02" data-bs-slide-to="1"  aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#card_destaques_mobile_02" data-bs-slide-to="2"  aria-label="Slide 2"></button>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#card_destaques_mobile_02" data-bs-slide="prev">
+              <img src="../imagens/setas/seta-esquerda-branca.svg" class="indicadores" alt="Previous">
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#card_destaques_mobile_02" data-bs-slide="next">
+              <img src="../imagens/setas/seta-direita-branca.svg" class="indicadores" alt="Previous">
+            </button>
+            
+            <div class="d-flex justify-content-center">
+              <a href="#">
+                <button class="button_ver_mais text-uppercase">Ver Mais</button>
+              </a>
+            </div>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active carossel_padd">
+              <div>
+                <img src="../imagens/t1/01.jpg" class="d-block w-100 h-100 px-4" alt="...">
+              </div>
+            </div>
+            <div class="carousel-item carossel_padd">
+              <div>
+                <img src="../imagens/t1/02.jpg" class="d-block w-100 h-100 px-4" alt="...">
+              </div>
+            </div>
+            <div class="carousel-item carossel_padd">
+              <div>
+                <img src="../imagens/t1/03.jpg" class="d-block w-100 h-100 px-4" alt="...">
+              </div>
+            </div>
+          </div>
+        </div> 
+      </div> 
+    </div>
+  <!----------------------------------------- /Mobile ---------------------------------------->
+  </main>
+
+  <footer class="container-fluid background_nav">
+    <div class="row m-auto">
+      <div class="col-12 d-flex justify-content-center px-0">
+        <nav class="navbar navbar-expand-lg d-none d-lg-block">
+          <div class="container-fluid">
+            <div class="collapse navbar-collapse d-flex justify-content-center" id="navbarNavDropdown">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase active margin_nav_right" href="index.html">HOME</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="#">EMPRESA</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase margin_nav" href="#">PROJECTOS EM COMERCIALIZAÇÃO</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="#">PORTFÓLIO</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase margin_nav_left" href="#">CONTACTOS</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <div class="row m-auto">
+      <div class="col-12 m-auto">
+        <h1 class="contactos">Contactos</h1>
+      </div>
+    </div>
+
+    <div class="row d-flex justify-content-center m-auto d-none d-lg-flex">
+      <div class="col-3 padding_morada">
+        <h3 class="informações_gerais_titulo">Morada</h3>
+        <p class="informações_gerais">Rua Lorem Ipsum, nº123, 1DTO, Almada, Portugal</p>
+      </div>
+
+      <div class="col-3 padding_telefone">
+        <h3 class="informações_gerais_titulo">Telefone</h3>
+        <p class="informações_gerais">(+351) 300 555 666</p>
+      </div>
+
+      <div class="col-3">
+        <h3 class="informações_gerais_titulo">E-mail</h3>
+        <p class="informações_gerais">geral@casaepropriedades.pt</p>
+      </div>
+    </div>
+
+    <!-----------------------------------------Mobile ---------------------------------------->
+
+    <div class="row d-flex justify-content-center d-inline d-lg-none margin_mobile">
+      <div class="col-12 text-center">
+        <h3 class="informações_gerais_titulo">Morada</h3>
+        <p class="informações_gerais">Rua Lorem Ipsum, nº123, 1DTO, Almada, <span><br></span> Portugal</p>
+      </div>
+    </div>
+
+    <div class="row d-flex justify-content-center d-inline d-lg-none"></div>
+      <div class="col-12 text-center d-inline d-lg-none">
+        <h3 class="informações_gerais_titulo">Telefone</h3>
+        <p class="informações_gerais">(+351) 300 555 666</p>
+      </div>
+    </div>
+
+    <div class="row d-flex justify-content-center d-inline d-lg-none"></div>
+      <div class="col-12 text-center d-inline d-lg-none">
+        <h3 class="informações_gerais_titulo">E-mail</h3>
+        <p class="informações_gerais">geral@casaepropriedades.pt</p>
+      </div>
+    </div>
+
+    <!----------------------------------------- /Mobile ---------------------------------------->
+
+
+
+    <div class="row divisoria_padd m-auto">
+      <div class="col-lg-8 col-11 border border-bottom border-danger m-auto">
+      </div>
+    </div>
+    
+    <div class="row m-auto">
+      <div class="col-12 d-flex justify-content-center">
+        <img src="../imagens/redes_sociais/facebook-branco.svg" class="logo_facebook" alt="">
+        <img src="../imagens/ralc.svg" class="logo_ralc" alt="">
+      </div>
+    </div>
+
+    <div class="row cookies_copyright cookies_margens">
+      <div class="col-12 d-flex justify-content-center">
+        <p>Política de Cookies</p>
+      </div>
+    </div>
+
+    <div class="row copy_margens d-none d-lg-inline">
+      <div class="col-12 d-flex justify-content-center">
+        <p>Copyright © Grupo MediaMaster.Todos os direitos reservados.</p>
+      </div>
+    </div>
+
+    <!------------------------ Mobile ------------------------>
+
+    <div class="row copy_margens d-inline d-lg-none">
+      <div class="col-12 d-flex justify-content-center">
+        <p>Copyright © Grupo MediaMaster.Todos os direitos reservados.</p>
+      </div>
+    </div>
+
+    <!------------------------ /Mobile ------------------------>
+
+  </footer>
+</body>
+</html>
